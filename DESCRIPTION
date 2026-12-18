@@ -30,6 +30,7 @@ Depends:
 Imports: 
     utils,
     graphics,
+    methods,
     lifecycle,
     scales,
     magrittr,
