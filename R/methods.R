@@ -1,5 +1,5 @@
 # Define otherwise undefined global variables for R CMD check
-utils::globalVariables(c(".key", ".rs.invokeShinyPaneViewer"))
+utils::globalVariables(c(".key", ".rs.invokeShinyPaneViewer", "rn"))
 
 #' Label points within a scatter plot drawing a gate
 #'
@@ -191,6 +191,8 @@ gate_int.numeric = 	function(  .dim1,
 #' column. 
 #' 
 #' @importFrom utils globalVariables
+#' @importFrom utils capture.output
+#' @importFrom methods is
 #' @importFrom tibble tibble
 #' @importFrom dplyr mutate
 #' @importFrom rlang env

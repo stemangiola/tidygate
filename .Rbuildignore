@@ -5,3 +5,4 @@ README.Rmd
 ^CRAN-SUBMISSION$
 ^cran-comments\.md$
 README_cache
+^\.git$
